@@ -3100,8 +3100,10 @@ footer {
         <a href="https://www.linkedin.com/in/dipak-varma-565ba81a0" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://www.instagram.com/_dipakkk_/" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="mailto:varmadipak14@gmail.com">Email</a>
+        <a href="tel:+917384882861" id="footCall">Call</a>
         <a href="https://open.spotify.com/user/31ed2b7ukrmpj3czqutvnqt2fewe" target="_blank" rel="noopener noreferrer">Spotify</a>
       </div>
+      <p class="foot-number" id="footNumber" hidden>You can reach me on +91 73848 82861</p>
     </div>
   </div>
 </footer>
@@ -5008,5 +5010,21 @@ body .refine-item{font-size:.86rem}
   .hero .hint{position:static;transform:none;justify-self:center;margin-top:5rem;bottom:auto;left:auto}
 }
 </style>
+<style>
+/* Footer: phone number line (desktop) */
+body p.foot-number{margin:.9rem 0 0;text-align:center!important;text-align-last:center;font-family:var(--font-sans);font-size:.85rem;letter-spacing:.04em;color:var(--text-secondary);user-select:all;animation:fnIn .4s ease both}
+@keyframes fnIn{from{opacity:0;transform:translateY(6px)}}
+body p,.booth .artist .about-t{hyphens:manual!important;-webkit-hyphens:manual!important}
+</style>
+<script>
+(function(){
+  var a=document.getElementById("footCall"),n=document.getElementById("footNumber");
+  if(!a||!n)return;
+  /* Mouse devices have no dialler: show the number. Touch devices open the phone app with the number ready. */
+  if(matchMedia("(hover: hover) and (pointer: fine)").matches){
+    a.addEventListener("click",function(e){e.preventDefault();n.hidden=false;});
+  }
+})();
+</script>
 </body>
 </html>
